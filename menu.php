@@ -287,7 +287,7 @@ if (isset($_GET['button'])) {
     <div class="container">
         <!-- Manual Button -->
         <div class="dropdown-container">
-            <button class="button" id="manualBtn">Manual<br>UZqTool 1.0</button>
+            <button class="button" id="manualBtn">UZqTool 1.0</button>
             <div class="dropdown" id="manualDropdown">
                 <a class="button" href="?button=tendon">Tendon</a>
                 <a class="button" href="?button=nerve-transversal">Nerve Transversal</a>
@@ -308,7 +308,7 @@ if (isset($_GET['button'])) {
         </div>
         <!-- Automático -->
         <div class="dropdown-container">
-            <button class="button" id="automaticBtn">Automatic<br>UZqTool 2.0</button>
+            <button class="button" id="automaticBtn">UZqTool 2.0</button>
             <div class="dropdown" id="automaticDropdown">
                 <!-- A definir -->
             </div>
